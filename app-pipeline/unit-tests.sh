@@ -8,7 +8,7 @@ cd "$(dirname "$0")/../.."
 
 TESTS=(
   account-manage action-error analysis-extra answer-media audit-coverage basic-location basic-review basic-speeding
-  call-link-peer call-number call-queue comparison create-own-project field-group-coverage forecast
+  call-link-peer call-number call-queue comparison create-own-project field-group-coverage field-question-types forecast
   geo-area-engine geo-engines geo-incident-engine geo-incident-insights geo-inspection-engine
   geo-inspection-insights geo-line-engine geo-point-design geo-point-engine geo-point-insights
   geo-point-issues geo-sample-engine geo-sample-rounds-engine geo-traffic-analysis helper-tours
