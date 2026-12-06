@@ -14,7 +14,7 @@ TESTS=(
   geo-point-issues geo-sample-engine geo-sample-rounds-engine geo-traffic-analysis helper-tours
   i18n office option-labels path-answers public-submit-rules question-crosstab question-map question-period
   question-insights question-trend question-viz estimator logic-engine logic-loops logic-test pipe-renumber questionnaire-diff questionnaire-readiness response-trend spss-export stats stats-exports survey-channel survey-overview survey-question-quality survey-report-extra supervisor-menu
-  survey-waves temp-password trend-target trial-run carry-forward consistency-core export-codes dasbor-layout dasbor-chart dasbor-insights voice-openrouter wave-trend-exports
+  survey-waves temp-password trend-target trial-run carry-forward consistency-core export-codes dasbor-layout dasbor-chart dasbor-insights voice-openrouter wave-trend-exports response-delete odata-cache
 )
 
 # Anything that tries to reach a database fails fast instead of hanging.
