@@ -21,7 +21,8 @@ expect() { # method, path, accepted statuses (a|b), label
   local got body=()
   # a GET carries no body: over HTTP/2 the Cloud Run front end resets a GET that has one
   [ "$1" != "GET" ] && body=(-H 'Content-Type: application/json' -d '{}')
-  got="$(curl -s -m 60 -o /dev/null -w '%{http_code}' -X "$1" "${body[@]}" "${URL}$2" || true)"
+  # a newer app version than any minimum the admin can set: with "force update" on, an app request without one is answered 426 before the route itself runs
+  got="$(curl -s -m 60 -o /dev/null -w '%{http_code}' -H 'x-app-version: 999.0.0' -X "$1" "${body[@]}" "${URL}$2" || true)"
   if [[ "$got" =~ ^($3)$ ]]; then
     echo "  ok    $4 ($1 $2 -> $got)"
   else
